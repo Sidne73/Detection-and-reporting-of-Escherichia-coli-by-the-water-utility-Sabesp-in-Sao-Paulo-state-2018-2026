@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code or these data extracts, please cite this release and the paper it accompanies."
+type: software
+title: "Code and data for: Detection and reporting of Escherichia coli by the water utility Sabesp in São Paulo state, Brazil, 2018–2026"
+abstract: >-
+  Python code and data extracts that reproduce every number, table and figure of the preprint
+  "Detection and reporting of Escherichia coli by the water utility Sabesp in São Paulo state,
+  Brazil, 2018–2026", from the open data of SISAGUA, the drinking-water quality information
+  system of Brazil's Ministry of Health.
+authors:
+  - family-names: "Natzuka Junior"
+    given-names: "Sidney"
+    affiliation: "Instituto de Física Teórica, Universidade Estadual Paulista (UNESP)"
+    orcid: "https://orcid.org/0009-0003-4756-6108"
+version: "1.0.0"
+date-released: "2026-12-03"
+# doi: "10.5281/zenodo.0000000"   # the concept DOI that Zenodo gives the first release (RELEASING.md, step 6)
+license: MIT
+keywords:
+  - drinking water
+  - Escherichia coli
+  - water-quality monitoring
+  - health surveillance
+  - SISAGUA
+  - Sabesp
+  - Brazil
+  - reproducible research
+references:
+  - type: article
+    title: >-
+      Detection and reporting of Escherichia coli by the water utility Sabesp in São Paulo state,
+      Brazil, 2018–2026
+    authors:
+      - family-names: "Natzuka Junior"
+        given-names: "Sidney"
+        affiliation: "Instituto de Física Teórica, Universidade Estadual Paulista (UNESP)"
+        orcid: "https://orcid.org/0009-0003-4756-6108"
+    journal: "medRxiv"
+    year: 2026
+    status: preprint
+    # doi: "10.1101/0000.00.00.00000000"   # the preprint's DOI, once medRxiv posts it
+  - type: data
+    title: "SISAGUA: Controle mensal – parâmetros básicos"
+    authors:
+      - name: "Ministério da Saúde (Brazil)"
+    url: "https://dados.gov.br/dados/conjuntos-dados/sisagua-controle-mensal-parametros-basicos"
+  - type: data
+    title: "SISAGUA: Vigilância – parâmetros básicos"
+    authors:
+      - name: "Ministério da Saúde (Brazil)"
+    url: "https://dados.gov.br/dados/conjuntos-dados/sisagua-vigilancia-parametros-basicos1"
+  - type: data
+    title: "SISAGUA: Controle mensal – amostras fora do padrão"
+    authors:
+      - name: "Ministério da Saúde (Brazil)"
+    url: "https://dados.gov.br/dados/conjuntos-dados/sisagua-controle-mensal-amostras-fora-do-padrao1"

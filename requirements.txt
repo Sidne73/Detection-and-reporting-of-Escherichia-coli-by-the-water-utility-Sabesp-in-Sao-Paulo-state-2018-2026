@@ -1,0 +1,15 @@
+# The versions with which the files in outputs/ were produced (Python 3.14.6).
+# These versions need Python 3.12 or later.
+#
+#   pip install -r requirements.txt
+#
+# The figures also need a LaTeX installation (TeX Live, MiKTeX or MacTeX).
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+statsmodels==0.15.0
+patsy==1.0.3
+formulaic==1.2.2
+matplotlib==3.11.2
+
+# To run the tests:  pip install pytest==9.2.0

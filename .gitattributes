@@ -1,0 +1,9 @@
+# Text files are stored and checked out with LF line endings, as the code writes them, so that
+# the outputs in this repository stay identical, byte for byte, on every operating system.
+* text=auto eol=lf
+
+# Binary files: the compressed data extracts and the figures.
+*.gz  binary
+*.zip binary
+*.pdf binary
+*.png binary

@@ -1,0 +1,44 @@
+{
+  "upload_type": "software",
+  "title": "Code and data for: Detection and reporting of Escherichia coli by the water utility Sabesp in São Paulo state, Brazil, 2018–2026",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Natzuka Junior, Sidney",
+      "affiliation": "Instituto de Física Teórica, Universidade Estadual Paulista (UNESP)",
+      "orcid": "0009-0003-4756-6108"
+    }
+  ],
+  "description": "<p>Python code and data extracts that reproduce every number, table and figure of the preprint <em>Detection and reporting of Escherichia coli by the water utility Sabesp in São Paulo state, Brazil, 2018–2026</em>, from the open data of SISAGUA, the drinking-water quality information system of Brazil's Ministry of Health.</p><p>Central result: in January–October 2026, Sabesp reported 142 positive <em>E. coli</em> analyses in 137,591 (0.103%), against 195 in 574,774 (0.0339%) in the same months of 2018 and 2022–2024; with calendar-month and municipality fixed effects, the rate ratio is 3.03 (95% CI 2.05–4.47).</p><p>The archive holds the Python package sisagua_ecoli, the <em>E. coli</em> extracts of the 27 official SISAGUA files (47 MB, with SHA-256 checksums), the outputs (241 numbers as LaTeX macros, Tables I–III, Figs. 1–4 and intermediate results) and 74 tests. The command python -m sisagua_ecoli analyse reproduces the outputs in about a minute (Python 3.12 or later; LaTeX for the figures). README.md describes every step, including how to rebuild the extracts from the official files.</p><p>The code is released under the MIT licence. The extracts and outputs are derived from SISAGUA open data published by Brazil's Ministry of Health under a Creative Commons Attribution licence, and are redistributed under the same licence; attribute the source as Ministério da Saúde, SISAGUA, dados.gov.br.</p>",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "drinking water",
+    "Escherichia coli",
+    "water-quality monitoring",
+    "health surveillance",
+    "SISAGUA",
+    "Sabesp",
+    "Brazil",
+    "reproducible research"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "relation": "references",
+      "identifier": "https://dados.gov.br/dados/conjuntos-dados/sisagua-controle-mensal-parametros-basicos",
+      "resource_type": "dataset"
+    },
+    {
+      "relation": "references",
+      "identifier": "https://dados.gov.br/dados/conjuntos-dados/sisagua-vigilancia-parametros-basicos1",
+      "resource_type": "dataset"
+    },
+    {
+      "relation": "references",
+      "identifier": "https://dados.gov.br/dados/conjuntos-dados/sisagua-controle-mensal-amostras-fora-do-padrao1",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Funding: Coordenação de Aperfeiçoamento de Pessoal de Nível Superior – Brasil (CAPES), Finance Code 001, Grant No. 88887.142182/2025-00."
+}

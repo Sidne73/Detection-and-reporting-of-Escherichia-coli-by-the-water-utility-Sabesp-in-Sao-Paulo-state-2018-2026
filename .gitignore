@@ -1,0 +1,19 @@
+# The official zip files (3.1 GB): download them with  python -m sisagua_ecoli download
+data/raw/*.zip
+data/raw/*.part
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# LaTeX logs from matplotlib, editors, operating systems
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
